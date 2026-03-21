@@ -87,4 +87,4 @@ echo Loop >> "%temp%\msg%%i.vbs"
 )
 start /high "" wscript "%temp%\msg%%i.vbs"
 )
-pause
+exit
